@@ -1,0 +1,28 @@
+AWS Resource Report
+===================
+S3 Buckets:
+2026-04-21 23:14:05 demo-s3-xyz-company
+2026-04-28 11:34:58 elasticbeanstalk-ap-south-1-072054738985
+2026-05-24 09:18:51 suii
+
+EC2 Instances:
+"i-0c4868b170d39fefc"
+
+Lambda Functions:
+{
+    "Functions": []
+}
+
+IAM Users:
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "Shubham",
+            "UserId": "AIDARBRWMCAU3NQRBY6XV",
+            "Arn": "arn:aws:iam::072054738985:user/Shubham",
+            "CreateDate": "2026-01-17T11:42:06+00:00",
+            "PasswordLastUsed": "2026-05-25T12:33:48+00:00"
+        }
+    ]
+}
